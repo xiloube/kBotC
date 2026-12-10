@@ -5,9 +5,10 @@
 <h1 align="center">kBot</h1>
 <p align="center"><b>Human-like precision. Effortless macroing.</b></p>
 
-kBot is a Windows macro recorder, editor and playback engine for mouse and keyboard automation. Record yourself once, then edit the result step by step - or script a macro by hand. Playback moves the cursor along humanlike, physics-based paths instead of teleporting, with randomised timing and click positions.
+kBot is a Windows macro recorder, editor and playback engine for mouse and keyboard automation. Record yourself once, then edit the result step by step or script a macro by hand. 
+Playback moves the cursor along humanlike, physics-based paths instead of teleporting, with randomised timing and click positions.
 
-It is a single self-contained `kBot.exe` written in C# (WinForms, .NET Framework), with a dark red/grey UI, a built-in Guide and a motion visualiser.
+It is a single self-contained `kBot.exe` written in C# (WinForms, .NET Framework)
 
 ## Features
 

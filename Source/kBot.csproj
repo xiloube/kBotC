@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8A7C2F3E-1B2D-4C5E-9F6A-3D4B5C6E7F80}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>kBot</RootNamespace>
+    <AssemblyName>kBot</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="src\Program.cs" />
+    <Compile Include="src\Native.cs" />
+    <Compile Include="src\Theme.cs" />
+    <Compile Include="src\KeyMap.cs" />
+    <Compile Include="src\Step.cs" />
+    <Compile Include="src\MacroIO.cs" />
+    <Compile Include="src\ImageSearch.cs" />
+    <Compile Include="src\ScreenSearch.cs" />
+    <Compile Include="src\HumanMouse.cs" />
+    <Compile Include="src\InputSender.cs" />
+    <Compile Include="src\GlobalHooks.cs" />
+    <Compile Include="src\Player.cs" />
+    <Compile Include="src\MainForm.cs" />
+    <Compile Include="src\Motor\Vec2.cs" />
+    <Compile Include="src\Motor\MotorProfile.cs" />
+    <Compile Include="src\Motor\MovementPlan.cs" />
+    <Compile Include="src\Motor\MotionPath.cs" />
+    <Compile Include="src\Motor\BezierPath.cs" />
+    <Compile Include="src\Motor\NoisePath.cs" />
+    <Compile Include="src\Motor\SubmovementPath.cs" />
+    <Compile Include="src\Motor\Trajectory.cs" />
+    <Compile Include="src\Motor\TrajectoryMetrics.cs" />
+    <Compile Include="src\Motor\MotorEngine.cs" />
+    <Compile Include="src\UI\DarkControls.cs" />
+    <Compile Include="src\UI\SplashForm.cs" />
+    <Compile Include="src\UI\StepDialog.cs" />
+    <Compile Include="src\UI\KeyDialog.cs" />
+    <Compile Include="src\UI\PromptForm.cs" />
+    <Compile Include="src\UI\InfoForm.cs" />
+    <Compile Include="src\UI\HelpForm.cs" />
+    <Compile Include="src\UI\BoxOverlay.cs" />
+    <Compile Include="src\UI\TrajectoryVisualizerForm.cs" />
+    <Compile Include="src\UI\WindowedInstanceForm.cs" />
+    <Compile Include="src\UI\CursorTrailOverlay.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
